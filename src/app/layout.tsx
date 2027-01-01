@@ -9,6 +9,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { CursorEnvironment } from "@/components/ui/CursorEnvironment";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -106,6 +107,7 @@ export default function RootLayout({
         </main>
 
         <SiteFooter />
+        <SpeedInsights />
       </body>
     </html>
   );
