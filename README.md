@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NOURY — Nourredine Hamed Personal Portfolio
 
-## Getting Started
+**Full-Stack Software Engineer | IoT & Cloud Engineer | Video Editor**  
+*"I build digital experiences and connected systems, and I create visual stories that make ideas memorable."*
 
-First, run the development server:
+A dark, cinematic personal portfolio built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS**, **Three.js**, and **Lucide Icons**. Designed with a static-first architecture for free deployment on **Vercel**, **Netlify**, or **Cloudflare Pages** with zero databases or paid APIs.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## Key Features
+
+- **Interactive 3D Hero Stage (`HeroSculptureCanvas` & `HeroStage`)**
+  - Procedural Three.js metallic sculpture with orbital telemetry rings, mouse-tracked lighting, gravitational particle field, and scroll parallax on desktop.
+  - Lightweight touch-interactive fallback (`SignalFrameVisual`) on mobile and `prefers-reduced-motion` devices.
+- **Engineering Showcase & 11-Section Case Studies (`/engineering`)**
+  - Documents all **13 public GitHub repositories** across 5 categories (*Full-Stack & Enterprise Applications*, *IoT & Embedded Systems*, *Cloud & Distributed Systems*, *Cybersecurity & Data Integrity*, *Data Analytics & Machine Learning*).
+  - Custom art-directed conceptual visuals (`ProjectVisualArtwork`) for every repository, paired with verified architecture diagrams, real R analysis charts, test counts, and honest scope notes.
+- **Creative Studio (`/creative`)**
+  - Cinematic environment structured for `16:9` and `9:16` video cuts, showreels, short-form editing, podcast & talking-head cuts, storytelling & pacing, color grading, sound design, and interactive before/after split comparisons.
+- **About & Contact (`/about`, `/contact`)**
+  - Factual academic background (Master's in IoT & Licence in Information Systems Development at ISET Mahdia), experience timeline, **Novation CITY 2023** award (*Sdrive*), **Scrum Fundamentals Certified (SFC)**, capability-grouped skills, 5 languages, direct contact channels, and downloadable CV (`/cv/Nourredine_Hamed_CV.pdf`).
+
+---
+
+## Project Structure
+
+```text
+noury-beyond-the-interface/
+├── public/
+│   ├── cv/Nourredine_Hamed_CV.pdf
+│   ├── images/projects/          # Verified EV Charging & Smart Greenhouse R plots
+│   └── icon.svg
+├── src/
+│   ├── app/
+│   │   ├── about/page.tsx
+│   │   ├── contact/page.tsx
+│   │   ├── creative/page.tsx
+│   │   ├── engineering/
+│   │   │   ├── page.tsx
+│   │   │   └── [slug]/page.tsx   # Static SSG case studies for all 13 repos
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── robots.ts
+│   │   └── sitemap.ts
+│   ├── components/
+│   │   ├── creative/             # CreativeStudioClient, CreativeModal, BeforeAfterSlider
+│   │   ├── engineering/          # EngineeringCard, EngineeringShowcaseClient, ProjectVisualArtwork, ArchitectureDiagram
+│   │   ├── hero/                 # HeroStage, HeroSculptureCanvas
+│   │   ├── home/                 # TwoWorldsSection, FeaturedWorkShowcase, SignalFrameVisual
+│   │   ├── layout/               # SiteHeader, SiteFooter
+│   │   └── ui/                   # CursorEnvironment, InteractiveTiltCard, AnimatedHeadline, Reveal
+│   └── data/
+│       ├── site.ts               # Brand, availability, contact, CV & navigation
+│       ├── engineeringProjects.ts# All 13 public repositories & case studies
+│       ├── creativeVideos.ts     # Video gallery & discipline slots
+│       └── about.ts              # Education, timeline, awards, languages & skills
+└── package.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Run Locally
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Open **http://localhost:3000** in your browser.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Production Build & Free Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+npm run start
+```
 
-## Deploy on Vercel
+Deployable directly on **Vercel** (free tier) with zero required environment variables.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Author
+
+**Nourredine Hamed (NOURY)**  
+- GitHub: [@NourredineHamed](https://github.com/NourredineHamed/)  
+- LinkedIn: [nourredine-hamed](https://linkedin.com/in/nourredine-hamed)
