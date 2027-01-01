@@ -19,8 +19,8 @@ export default function CreativeStudioPage() {
         description="A cinematic editorial space dedicated to pacing, narrative rhythm, color grading, and sound design — structured so real video productions drop in effortlessly as they are completed."
         rightSlot={
           <div className="border border-white/[0.08] bg-[#101012] px-4 py-3 font-mono text-[10px] uppercase tracking-[0.18em] text-zinc-400">
-            Data Source:{" "}
-            <span className="text-[#60A5FA]">src/data/creativeVideos.ts</span>
+            Tools:{" "}
+            <span className="text-[#60A5FA]">Premiere Pro · CapCut · Lightroom</span>
           </div>
         }
       />

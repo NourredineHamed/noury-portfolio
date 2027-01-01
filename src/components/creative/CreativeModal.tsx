@@ -113,7 +113,7 @@ export function CreativeModal({ entry, onClose }: CreativeModalProps) {
           <div className="flex aspect-video w-full flex-col items-center justify-center border border-dashed border-white/15 bg-[#090909] p-8 text-center">
             <Film className="h-6 w-6 text-[#60A5FA] mb-3" />
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-zinc-400">
-              Coming soon — add media path in src/data/creativeVideos.ts
+              Coming soon — media preview in preparation
             </p>
           </div>
         )}

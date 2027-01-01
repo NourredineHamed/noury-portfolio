@@ -200,12 +200,7 @@ export function CreativeStudioClient() {
                   </div>
 
                   <div className="border-t border-white/[0.08] pt-5 font-mono text-[11px] text-zinc-500">
-                    Add real cuts, YouTube/Vimeo embeds, or before/after frames
-                    in{" "}
-                    <code className="text-[#60A5FA]">
-                      src/data/creativeVideos.ts
-                    </code>
-                    .
+                    16:9 Showreels · 9:16 Vertical Cuts · Before &amp; After Comparisons
                   </div>
                 </div>
               </div>
